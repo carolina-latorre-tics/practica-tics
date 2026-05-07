@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    padding: 20px;
+     }
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+   }
+.modulo {
+    background-color: #ffffff;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+        }
+
+p {
+    color: Red;
+  }
+
+span {
+    font-weight: bold;
+    color: #2980b9;
+     }
